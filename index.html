@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAAS Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Caveat:wght@400..700&family=Homemade+Apple&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+    body{
+        background-color: #e6d4b0;
+        background: linear-gradient(135deg, #ddd8c5, #d3beff);
+          font-family: Roboto Condensed, sans-serif;
+          color: #111132;
+       
+    }
+    .nav-bar{
+        height: 8cqw;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 10px;
+        height: 80px;
+        width: 100%;
+        border:transparent;
+    }
+    
+    .nav-link{
+        font-weight: bold;
+        font-size: 25px;
+        color: #584591;
+        text-decoration: none;
+        position: relative;
+    
+    }
+    .login-button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #5f20ab;
+        color: rgb(250, 250, 250);
+        width: 130px;
+       font-size: 20px;
+        font-weight: bold;
+        border-radius: 8px;
+       height: 50px;
+        cursor: pointer;
+          font-family: Roboto Condensed, sans-serif;
+       
+       
+    }
+    .logo{
+        position: relative;
+        left: -50px;
+         
+    }
+    
+    .flow{
+        color:#8e70d5;
+    }
+    .hero-section{
+        display: flex;
+        flex-direction: column;
+     border-radius: 10px;
+     margin-top: 60px;
+     margin-bottom: 20px;
+       background: linear-gradient(135deg,#c994e1 #fefafa, );
+       
+    }
+    .get-started-button{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       position: relative;
+        left: 30px;
+        background-color:  #5f20ab;
+        color: rgb(255, 255, 255);
+        width: 130px;
+       font-size: 20px;
+        font-weight: bold;
+        border-radius: 8px;
+       height: 50px;
+        cursor: pointer;
+        font-family: Roboto Condensed, sans-serif;
+       
+    }
+    .p1{
+         display: flex;
+        font-size: 20px;
+        font-weight: bold;
+        color: #5f20ab;
+        position: relative;
+        left: 30px;
+        background-color: #bca480;
+        width: 250px;
+      background: linear-gradient(135deg, #e3c6ff, #fefafa);
+        height: 40px;
+        margin-top: 20px;
+       border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+  
+.h2-1{
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    color: #172554;
+    position: relative;
+    left: 30px;
+    margin-top: 8px;
+}
+.h2-2{
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    color:#5f20ab;
+    position: relative;
+    left: 30px;
+margin-top: -37px;
+}
+.p2{
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    color: #3d496f;
+    position: relative;
+    left: 30px;
+}
+img{
+    width: 250px;
+    height: 80px;
+}
+.benefit-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    background: linear-gradient(135deg,  #ddd8c5,#bba8ff);
+    border-radius: 10px;
+    border: transparent;
+}
+
+.exp-but{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.highlight{
+    color: #5f20ab;
+    font-weight: bold;
+}
+.bft-p1{
+    display: flex;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    font-weight: bold;
+    color: #0f162d;
+    background: linear-gradient(135deg, #e3c6ff, #fefafa);
+    border-radius: 10px;
+    position: relative;
+    left: 200px;
+}
+.bft-h2{
+    display: flex;
+    font-size: 40px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #754bce;
+    margin-top: -10px;
+}
+.bft-p2{
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #0f162d;
+    margin-top: -10px;
+}
+
+
+.svtm-h2, .storg-h2, .collab-h2, .trkprg-h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  font-size: clamp(16px, 1.7vw, 22px);
+    font-weight: bold;
+    color: #101937;
+    position: relative;
+    top: -20px;
+   background: linear-gradient(135deg, #a0a1d3, #fefafa);
+    width: 250px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+.benefit-cards-1,
+.benefit-cards-2 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+    margin: 10px 0;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.save-time,
+.stay-organized,
+.collaborate,
+.track-progress {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    flex: 1 1 350px;
+    max-width: 500px;
+    min-width: 0;
+    min-height: 200px;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    background: linear-gradient(135deg, #cac4b5, #c09be3);
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(75, 75, 74, 0.993);
+}
+
+
+
+.svtm-p, .storg-p, .collab-p, .trkprg-p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   font-size: clamp(16px, 1.7vw, 22px);
+   
+    color: #101937;
+    position: relative;
+    top: -10px;
+    width: 400px;
+    text-align: center;
+  
+    width: 100%;
+    max-width: 100%;
+    padding: 0 5px;
+    margin: 0;
+    
+}
+.explore-button{
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #5f20ab;
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    height: 50px;
+}
+/*Laptop*/
+@media (max-width: 1024px) {
+    .bft-h2{
+        font-size: 40px;
+    }                                                
+    .logo{
+        position: relative;
+        left: 0px;
+    }
+    .logo img{
+        width: 170px;
+        height: 70px;
+    }
+    .nav-bar {
+        height: auto;
+      gap: 10px;
+        padding: 10px;
+    
+     
+    }
+    .nav-link{
+        font-size: 22px;
+    }
+.hero-section{
+    width: 90%;
+    margin: 0 auto;
+
+}
+.benefit-section{
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.login-button{
+    width: 110px;
+    height: 40px;
+    font-size: 15px;
+}
+
+
+
+}
+
+/*Tablet*/
+@media (max-width: 768px) {
+    .p1{
+        width: 220px;
+        height: 30px;
+        font-size: 17px;
+    }
+    .h2-1{
+        font-size: 18px;
+    }
+    .h2-1{
+        font-size: 18px;
+    }
+    .get-started-button{
+        width:110px ;
+        height: 40px;
+        font-size: 18px;
+    }
+    .bft-p1{
+        width: 210px;
+        height: 30px;
+        font-size: 18px;
+        position: relative;
+        left: 90px;
+    }
+    .bft-h2{
+        font-size:27px;
+    }
+    .bft-p2{
+        font-size: 19px;
+    }
+   
+    .nav-bar {
+    flex:0 0 200px;
+        height: auto;
+        gap: 15px;
+        padding: 10px;
+    }
+    .nav-link{
+        font-size: 16.5px;
+    }
+    .login-button{
+        font-size: 12px;
+        width: 80px;
+        height: 30px;
+    }
+    .logo img{
+      
+        width: 120px;
+        height: 45px;
+    }
+    .hero-section{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .benefit-section{
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 40px;
+    }
+    
+    .svtm-h2, .storg-h2, .trkprg-h2, .collab-h2{
+        width: 130px;
+        height: 22px;
+      font-size: clamp(16px, 1.7vw, 22px);
+        position: relative;
+        top: 4px;
+        margin-bottom: 30px;
+    }
+    .svtm-p, .storg-p, .collab-p,.trkprg-p{
+        margin-top: 40px;
+    }
+    .hero-section{
+        position: relative;
+        left: -30px;
+    }
+    .explore-button{
+        width: ;
+        height: 30px;
+        font-size: 16px;
+    }
+}
+/*Mobile*/
+@media(max-width:480px){
+   .p1{
+    max-width: 80%;
+        width: 190px;
+        height: 28px;
+        font-size: 15px;
+    }
+    .h2-1{
+        font-size: 12px;
+    }
+    .h2-2{
+        font-size: 12px;
+         margin-top:-11px;
+    }
+    
+    .get-started-button{
+        width: 95px;
+        height: 27px;
+        font-size: 13px;
+    }
+    .bft-p1{
+        width: 170px;
+        height: 23px;
+        font-size: 16px;
+        position: relative;
+        left: 40px;
+        width: 75%;
+    }
+    .bft-h2{
+        font-size:18px;
+    }
+    .bft-p2{
+        font-size: 15px;
+    }
+   
+    .nav-bar {
+    flex:0 0 200px;
+        height: auto;
+        gap: 15px;
+        padding: 10px;
+    }
+    .nav-link{
+        font-size: 11.5px;
+    }
+    .login-button{
+      display: none;
+    }
+    .logo img{
+      
+        width: 80px;
+        height: 30px;
+    }
+    .hero-section{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .benefit-section{
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 40px;
+    }
+   
+    
+    .svtm-h2, .storg-h2, .trkprg-h2, .collab-h2{
+        width: 100px;
+        height: 18px;
+       font-size: clamp(16px, 1.7vw, 22px);
+        position: relative;
+        top: -15px;
+    }
+    .hero-section{
+        position: relative;
+        left: -30px;
+    }
+    .explore-button{
+       
+        height: 35px;
+        font-size: 12px;
+    }
+    .p2{
+        font-size: 12px;
+    }
+    .svtm-p, .storg-p, .collab-p, .trkprg-p{
+      font-size: clamp(16px, 1.7vw, 22px);
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: center;
+        position: relative;
+        margin-top: -10px;
+        top: 5px;
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    white-space: normal;
+    box-sizing: border-box;
+}
+    
+}
+</style>
+</head>
+<body>
+    <div class="nav-bar">
+        <div class="logo">
+            <img src="./SAAS-files/logo.png" alt="Logo">
+        </div>
+        <div class="nav-link">
+            <p></p>Home</p>
+        </div>
+        <div class="nav-link">
+            <p></p>Features</p>
+        </div>
+        <div class="nav-link">
+            <p>Pricing</p>
+        </div>
+        <button class="login-button">
+            <p>Get Started</p>
+        </button>
+    </div>
+    <div class="hero-section">
+        <div class="p1">
+            <p id="box-p">Your Productivity Partner</p>
+        </div>
+        <div class="h2-1">
+           <h2>Make Your WorkFlow Flow Effortlessly with <span style="color: #5f20ab;">FlowPilot</span> </h2>
+        </div>
+        <div class="h2-2">
+            <h2><span style="color: #172554;">Work Smarter</span>, Achieve More</h2>
+        </div>
+        <div class="p2">
+            <p>Bring Your Tasks, Projects, and Productivity together in one place</p>
+        </div>
+        <button class="get-started-button">
+            <p>Get Started</p>
+        </button>
+    </div>
+<div class="benefit-section">
+    <div class="benefit-header">
+        <p class="bft-p1">WHY <span class="highlight">   FLOWPILOT</span>? </p>
+        <h2 class="bft-h2">Everything flows better when organized.</h2>
+        <p class="bft-p2">Spend less time managing work and more in making progress.</p>
+    </div>
+    
+    <div class="benefit-cards-1">
+        <div class="save-time">
+            <h2 class="svtm-h2">Save Time</h2>
+            <p class="svtm-p">Streamline your workflow and reduce time spent on repetitive tasks with our intuitive automation features.</p>
+        </div>
+        <div class="stay-organized">
+            <h2 class="storg-h2">Stay Organized</h2>
+            <p class="storg-p">Keep all your tasks, projects, and files in one place, making it easy to stay on top of your work and collaborate with your team.</p>
+        </div>
+    </div>
+   
+    <div class="benefit-cards-2">
+        <div class="collaborate">
+            <h2 class="collab-h2">Collaborate</h2>
+            <p class="collab-p">Work together seamlessly with your team, share updates, and communicate in real-time to achieve your goals faster.</p>    
+        </div>
+        <div class="track-progress">
+            <h2 class="trkprg-h2">Track Progress</h2>
+            <p class="trkprg-p">Focus on what matters most and achieve your goals with our powerful productivity tools and insights.</p>
+         </div>
+    </div>
+        <div class="exp-but">
+         <button class="explore-button">Explore benefits &#10140;
+        </button>
+        </div>
+</div>
+<div class=""
+<div class="footer">
+    <p>© 2024 FlowPilot. All rights reserved.</p>
+</body>
+</html>
